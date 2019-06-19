@@ -47,3 +47,26 @@ Now run `service shadowsocks-libev start`
 
 ## run over https
 
+```
+~/.acme.sh/acme.sh --issue --dns dns_cf -d subdomain.example.com
+```
+
+config-443.json
+```
+{
+    "server":"0.0.0.0",
+    "server_port":443,
+    "password":"aSecertPassword",
+    "timeout":300,
+    "user":"nobody",
+    "method":"chacha20-ietf-poly1305",
+    "nameserver": "8.8.8.8",
+    "fast_open":true,
+    "reuse_port":true,
+    "no_delay":true,
+    "plugin":"/etc/shadowsocks-libev/v2ray-plugin",
+    "plugin_opts":"server;tls;host=subdomain.example.com;path=/ws;cert=/path-to/.acme.sh/subdomain.example.com/subdomain.example.com.cer;key=/path-to/.acme.sh/subdomain.example.com/subdomain.example.com.key;loglevel=none"
+}
+```
+
+`nohup  ss-server -c config-443.json 2>1 &`
