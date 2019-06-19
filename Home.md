@@ -47,7 +47,12 @@ Now run `service shadowsocks-libev start`
 
 ## run over https
 
+
+https://github.com/Neilpang/acme.sh/wiki/dnsapi
+
 ```
+export CF_Key="sdfsdfsdfljlbjkljlkjsdfoiwje"
+export CF_Email="xxxx@sss.com"
 ~/.acme.sh/acme.sh --issue --dns dns_cf -d subdomain.example.com
 ```
 
