@@ -9,7 +9,7 @@ services:
     ports:
       - "0.0.0.0:10001:8388"
     environment:
-      - PASSWORD=xiuyu
+      - PASSWORD=password
       - METHOD=chacha20
       - ARGS=--plugin v2ray-plugin --plugin-opts server;tls; -u
     restart: always
@@ -22,8 +22,8 @@ server {
     listen 443 ssl;
     server_name ssray.xiuyu.li;
 
-    ssl_certificate /etc/nginx/acme/ssray.xiuyu.li/fullchain.cer;
-    ssl_certificate_key /etc/nginx/acme/ssray.xiuyu.li/ssray.xiuyu.li.key;
+    ssl_certificate /etc/nginx/acme/subdomain.xiuyu.li/fullchain.cer;
+    ssl_certificate_key /etc/nginx/acme/subdomain.xiuyu.li/subdomain.xiuyu.li.key;
     ssl_session_timeout  10m;
     ssl_ciphers HIGH:!aNULL:!MD5;
     ssl_prefer_server_ciphers on;
