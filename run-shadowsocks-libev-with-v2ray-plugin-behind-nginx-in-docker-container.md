@@ -15,6 +15,7 @@ services:
       - "443:443"
     links:
       - shadowsocks-libev
+    restart: always
   shadowsocks-libev:
     container_name: shadowsocks-libev
     image: nickleefly/shadowsocks-libev:3.3.0-1.1.0
