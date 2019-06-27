@@ -53,6 +53,7 @@ https://github.com/Neilpang/acme.sh/wiki/dnsapi
 ```
 export CF_Key="sdfsdfsdfljlbjkljlkjsdfoiwje"
 export CF_Email="xxxx@sss.com"
+~/.acme.sh/acme.sh --issue -d 'example.com' -d '*.example.com' --dns dns_cf -k ec-256
 ~/.acme.sh/acme.sh --issue --dns dns_cf -d subdomain.example.com
 ```
 
