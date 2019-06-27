@@ -32,7 +32,7 @@ services:
 ```
 server {
     listen 443 ssl;
-    server_name ssray.xiuyu.li;
+    server_name subdomain.xiuyu.li;
 
     ssl_certificate /etc/nginx/acme/subdomain.xiuyu.li/fullchain.cer;
     ssl_certificate_key /etc/nginx/acme/subdomain.xiuyu.li/subdomain.xiuyu.li.key;
