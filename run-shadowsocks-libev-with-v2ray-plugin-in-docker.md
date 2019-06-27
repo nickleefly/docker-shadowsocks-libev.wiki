@@ -11,7 +11,7 @@ services:
     environment:
       - PASSWORD=password
       - METHOD=chacha20
-      - ARGS=--plugin v2ray-plugin --plugin-opts server;tls; -u
+      - ARGS=--plugin v2ray-plugin --plugin-opts server;path=/ -u
     restart: always
 ```
 
